@@ -37,15 +37,6 @@
   function addThumb(el, src, label) {
     var box = document.createElement('div');
     box.className = 'print-thumb';
-    if (src) {
-      var img = document.createElement('img');
-      img.src = src;
-      img.alt = label;
-      img.onerror = function () {
-        if (img.src.indexOf('maxresdefault') > -1) img.src = img.src.replace('maxresdefault', 'hqdefault');
-      };
-      box.appendChild(img);
-    }
     box.appendChild(note(label));
     // put the thumbnail after the video's wrapper so it isn't clipped by it
     var wrap = el.closest('.video-embed,.video-container,.video-hero,.hero-media,.gallery-item') || el;
