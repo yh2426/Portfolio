@@ -66,8 +66,11 @@
       img.alt = '';
       v.parentNode.insertBefore(img, v.nextSibling);
     });
+    document.querySelectorAll('.gallery-grid').forEach(function (g) {
+      if (g.children.length > 4) g.classList.add('print-dense');
+    });
     var s = document.createElement('style');
-    s.textContent = '.print-still{display:none}@media print{.print-still{display:block!important;width:100%;height:100%;object-fit:cover}}';
+    s.textContent = '@media print{.gallery-grid.print-dense{grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:8px!important}}.print-still{display:none}@media print{.print-still{display:block!important;width:100%;height:100%;object-fit:cover}}';
     document.head.appendChild(s);
   });
 })();
