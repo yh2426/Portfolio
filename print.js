@@ -20,6 +20,11 @@
     '  img,.print-thumb,.problem-card,.solution-card,.gallery-item,.pub-note{break-inside:avoid;page-break-inside:avoid}',
     '  h2,.gallery-title{break-after:avoid;page-break-after:avoid}',
     '  .gallery-title{margin-top:32px}',
+    '  p,li{orphans:3;widows:3}',
+    '  .hero-img,.hero-media img,.full-width-img,.gallery-img{width:auto!important;max-width:100%;max-height:150mm;margin-left:auto;margin-right:auto;object-fit:contain}',
+    '  .hero-img,.hero-media{margin-bottom:32px!important}',
+    '  .process-gallery{margin:16px 0 24px;grid-template-columns:repeat(2,minmax(0,1fr))!important}',
+    '  .grid-img{aspect-ratio:auto!important;max-height:85mm;object-fit:contain}',
     '  .gallery-grid{margin-bottom:32px;grid-template-columns:repeat(3,minmax(0,1fr))!important}',
     '  .video-caption{display:none!important}',
     '  .gallery-item img{transform:none!important}',
@@ -51,12 +56,18 @@
       addThumb(f, thumb, f.getAttribute('title') || 'Video demo');
     });
     document.querySelectorAll('video').forEach(function (v) {
-      // local looping clips inside galleries: just drop them from print
-      var item = v.closest('.gallery-item');
-      if (item) item.classList.add('print-hide');
+      // local looping clips: show a still frame (<name>_poster.jpg) in print
+      var srcEl = v.querySelector('source');
+      var src = (srcEl && srcEl.getAttribute('src')) || v.getAttribute('src') || '';
+      if (!src) return;
+      var img = document.createElement('img');
+      img.src = src.replace(/\.mp4$/i, '_poster.jpg');
+      img.className = 'print-still';
+      img.alt = '';
+      v.parentNode.insertBefore(img, v.nextSibling);
     });
     var s = document.createElement('style');
-    s.textContent = '@media print{.print-hide{display:none!important}}';
+    s.textContent = '.print-still{display:none}@media print{.print-still{display:block!important;width:100%;height:100%;object-fit:cover}}';
     document.head.appendChild(s);
   });
 })();
