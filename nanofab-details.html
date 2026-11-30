@@ -4,67 +4,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nanofab VR Training Modules | Yinqi Huang</title>
-    <style>
-        :root {
-            --bg: #ffffff; --text: #111111; --accent: #6366f1; --gray: #fcfcfd; --border: #f2f2f2; --sub: #999999;
-        }
-
-        body { font-family: 'Inter', -apple-system, sans-serif; margin: 0; background: var(--bg); color: var(--text); line-height: 1.6; -webkit-font-smoothing: antialiased; }
-
-        nav {
-            padding: 1.2rem 5%;
-            display: flex; justify-content: space-between; align-items: center;
-            border-bottom: 1px solid var(--border);
-            position: sticky; top: 0; background: rgba(255,255,255,0.9); backdrop-filter: blur(20px); z-index: 100;
-        }
-        .back-link {
-            text-decoration: none; color: var(--text); font-weight: 700;
-            font-size: 0.7rem; text-transform: uppercase; letter-spacing: 1px;
-        }
-        .back-link:hover { color: var(--accent); }
-        .nav-brand { font-weight: 900; letter-spacing: 2px; font-size: 0.8rem; }
-
-        .container { max-width: 900px; margin: 60px auto; padding: 0 5%; }
-
-        h1 { font-size: 2.2rem; font-weight: 800; letter-spacing: -1.5px; margin-bottom: 10px; line-height: 1.1; }
-        .tagline { font-size: 1rem; color: var(--sub); margin-bottom: 50px; }
-
-        .hero-media {
-            width: 100%; border-radius: 4px; overflow: hidden;
-            margin-bottom: 60px; border: 1px solid var(--border); background: #f9f9fb;
-        }
-        .hero-media img { width: 100%; height: auto; display: block; }
-
-        .main-grid { display: grid; grid-template-columns: 2fr 1fr; gap: 60px; }
-        .cs-section { margin-bottom: 60px; }
-        h2 { font-size: 0.8rem; font-weight: 800; margin-bottom: 20px; color: var(--accent); text-transform: uppercase; letter-spacing: 2px; }
-        p { font-size: 0.95rem; color: #444; margin-bottom: 20px; text-align: justify; }
-
-        .sidebar-box { background: var(--gray); padding: 30px; border-radius: 12px; border: 1px solid var(--border); position: sticky; top: 100px; }
-        .sidebar-box h3 { font-size: 0.65rem; text-transform: uppercase; color: var(--sub); margin-bottom: 10px; letter-spacing: 1.5px; }
-        .sidebar-box p { font-weight: 600; font-size: 0.85rem; margin-bottom: 25px; color: var(--text); }
-
-        .example-card { border-left: 3px solid var(--accent); background: #f8f8ff; padding: 20px; border-radius: 2px; margin: 25px 0; font-size: 0.9rem; }
-        .card-label { font-weight: 800; font-size: 0.6rem; text-transform: uppercase; display: block; margin-bottom: 8px; letter-spacing: 1px; }
-
-        .gallery-title { font-size: 1.2rem; font-weight: 800; margin: 80px 0 30px 0; border-top: 1px solid var(--border); padding-top: 60px; letter-spacing: -0.5px; }
-        .gallery-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 100px; }
-        .gallery-item { border-radius: 2px; overflow: hidden; border: 1px solid var(--border); aspect-ratio: 4/3; background: #f9f9fb; }
-        .gallery-item img { width: 100%; aspect-ratio: 4/3; object-fit: cover; display: block; }
-
-        @media (max-width: 768px) {
-            .main-grid { grid-template-columns: 1fr; }
-            .gallery-grid { grid-template-columns: repeat(2, 1fr); }
-            h1 { font-size: 1.8rem; }
-        }
-    </style>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300;1,6..72,400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site.css">
+    <style>.gallery-grid{grid-template-columns:repeat(4,minmax(0,1fr))}@media(max-width:900px){.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}</style>
 </head>
 <body>
 
-    <nav>
-        <a href="index.html" class="back-link">← BACK</a>
-        <div class="nav-brand">YINQI HUANG</div>
-    </nav>
+    <header class="site-nav"><div class="wrap">
+        <a href="index.html" class="brand">Yinqi (David) Huang</a>
+        <nav><a href="index.html#work" class="is-active">Work</a><a href="index.html#lab">Lab</a><a href="process/index.html">Log</a><a href="about.html">About</a></nav>
+    </div></header>
 
     <div class="container">
         <h1>Nanofab VR Training Modules</h1>
@@ -115,5 +66,10 @@
         </div>
     </div>
 
+
+    <footer class="site-foot"><div class="wrap"><div class="foot-in">
+        <a href="index.html#work" class="back">← All work</a>
+        <a href="hive.html" class="next"><span>Next project</span><span class="t">H!VE</span></a>
+    </div></div></footer>
 </body>
 </html>
