@@ -25,7 +25,7 @@
     '  .hero-img,.hero-media{margin-bottom:32px!important}',
     '  .process-gallery{margin:16px 0 24px;grid-template-columns:repeat(2,minmax(0,1fr))!important}',
     '  .grid-img{aspect-ratio:auto!important;max-height:85mm;object-fit:contain}',
-    '  .gallery-grid{margin-bottom:32px;grid-template-columns:repeat(3,minmax(0,1fr))!important}',
+    '  .gallery-grid{margin-bottom:32px;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:10px}',
     '  .video-caption{display:none!important}',
     '  .gallery-item img{transform:none!important}',
     '}'
