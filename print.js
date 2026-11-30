@@ -20,7 +20,8 @@
     '  img,.print-thumb,.problem-card,.solution-card,.gallery-item,.pub-note{break-inside:avoid;page-break-inside:avoid}',
     '  h2,.gallery-title{break-after:avoid;page-break-after:avoid}',
     '  .gallery-title{margin-top:32px}',
-    '  .gallery-grid{margin-bottom:32px}',
+    '  .gallery-grid{margin-bottom:32px;grid-template-columns:repeat(3,minmax(0,1fr))!important}',
+    '  .video-caption{display:none!important}',
     '  .gallery-item img{transform:none!important}',
     '}'
   ].join('\n');
