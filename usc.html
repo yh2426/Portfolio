@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selected Work | Yinqi (David) Huang</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300;1,6..72,400&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="site.css">
+    <style>
+        .intro { padding: 72px 0 56px; }
+        .eyebrow { margin: 0 0 24px; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--sub); }
+        .intro h1 { margin: 0 0 24px; }
+        .intro p { max-width: 720px; font-size: 18px; color: var(--sub); }
+
+        .piece {
+            display: grid; grid-template-columns: 64px minmax(0, 1fr) minmax(0, 1.4fr); gap: 40px;
+            padding: 56px 0; border-top: 1px solid var(--ink); align-items: start;
+        }
+        .piece .num { font-family: var(--serif); font-size: 22px; color: var(--sub); }
+        .piece h2 { border: 0; padding: 0; margin: 0 0 12px; font-size: 36px; }
+        .piece .meta { font-size: 13px; letter-spacing: 0.04em; color: var(--sub); margin: 0 0 20px; }
+        .piece .role { font-size: 15px; margin: 0 0 16px; }
+        .piece .role b { font-weight: 500; }
+        .piece p { font-size: 16px; }
+        .piece .more {
+            display: inline-block; margin-top: 8px; font-size: 13px; font-weight: 500;
+            letter-spacing: 0.06em; text-transform: uppercase; border-bottom: 1px solid var(--ink);
+            text-decoration: none; padding-bottom: 2px;
+        }
+        .media .video-embed { margin-top: 0; }
+        .media .video-embed + .video-embed { margin-top: 16px; }
+        .media img { display: block; width: 100%; height: auto; background: var(--thumb); }
+        .media .cap { font-size: 13px; color: var(--sub); margin: 10px 0 0; }
+
+        @media (max-width: 900px) {
+            .piece { grid-template-columns: 1fr; gap: 20px; }
+            .piece .media { order: 2; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-nav"><div class="wrap">
+        <a href="index.html" class="brand">Yinqi (David) Huang</a>
+        <nav><a href="index.html">Full portfolio</a><a href="about.html">About</a></nav>
+    </div></header>
+
+    <div class="wrap">
+        <section class="intro">
+            <p class="eyebrow">Selected Work</p>
+            <h1>Designing and building immersive and interactive media</h1>
+            <p>Six projects across XR research, virtual production, and creative coding. For each, my role and contribution are listed; team projects note the parts I made. Each title links to a full case study.</p>
+        </section>
+
+        <!-- 01 CLAd-VR -->
+        <article class="piece">
+            <span class="num">01</span>
+            <div>
+                <h2>CLAd-VR</h2>
+                <p class="meta">2026 · NYU Dept. of Computer Science and Engineering · PI: Prof. Dishita Turakhia</p>
+                <p class="role"><b>My role:</b> Student Researcher — built the Ghost Hands prototype and the AI audio guidance system; helped run user studies.</p>
+                <p>An adaptive VR training system for machining. When a learner makes an error, Ghost Hands overlays recorded hand demonstrations onto the task, and a language model generates a spoken hint in real time. The study (n=7, EEG + gaze) contributed to a poster accepted at IEEE ISMAR 2026 (XRSPro Workshop), on which I am a co-author.</p>
+                <a class="more" href="cladvr-details.html">Full case study →</a>
+            </div>
+            <div class="media">
+                <div class="video-embed"><iframe src="https://www.youtube.com/embed/W6sl5Jp0b7A" title="CLAd-VR: an error triggers Ghost Hands and the AI audio hint" allowfullscreen></iframe></div>
+                <div class="video-embed"><iframe src="https://www.youtube.com/embed/GouMU1og3J4" title="CLAd-VR: another error triggering Ghost Hands and the AI audio hint" allowfullscreen></iframe></div>
+                <p class="cap">Two demos: learner errors trigger Ghost Hands and the AI audio hint.</p>
+            </div>
+        </article>
+
+        <!-- 02 Virtual Production -->
+        <article class="piece">
+            <span class="num">02</span>
+            <div>
+                <h2>Virtual Production Project</h2>
+                <p class="meta">2025 · NYU IDM, Virtual Production Development · Instructor: Grant Ng</p>
+                <p class="role"><b>My role:</b> MoCap Lead, Sound Engineer, and Unreal Engine 5 Producer in a 3-person team; I performed as the actor.</p>
+                <p>A hand-to-hand combat short built through a full virtual production pipeline: OptiTrack motion capture, MotionBuilder, and cinematic rendering in Unreal Engine 5. When MotionBuilder failed to recognize the exported bone hierarchy, I mapped the skeleton to our custom rigs by hand.</p>
+                <a class="more" href="vp-details.html">Full case study →</a>
+            </div>
+            <div class="media">
+                <div class="video-embed"><iframe src="https://www.youtube.com/embed/kocNFBJFg7Y?rel=0&amp;modestbranding=1" title="Virtual Production Project — final film" allowfullscreen></iframe></div>
+                <p class="cap">Final film.</p>
+            </div>
+        </article>
+
+        <!-- 03 Comedic Short -->
+        <article class="piece">
+            <span class="num">03</span>
+            <div>
+                <h2>Unreal Comedic Short Film</h2>
+                <p class="meta">NYU IDM, Humor Storytelling course</p>
+                <p class="role"><b>My role:</b> Solo project — writing, characters, facial performance, and rendering.</p>
+                <p>Two soldiers guard an abandoned military base without knowing why. I built the characters from 3D scans in MetaHuman, animated the bodies with Mixamo, and performed both faces myself with Live Link Face to get the deadpan timing.</p>
+                <a class="more" href="comedy-details.html">Full case study →</a>
+            </div>
+            <div class="media">
+                <div class="video-embed"><iframe src="https://www.youtube.com/embed/Hzb5TydQHis" title="Please stop talking... — comedic short film" allowfullscreen></iframe></div>
+                <p class="cap">Final film.</p>
+            </div>
+        </article>
+
+        <!-- 04 Immersive Classroom -->
+        <article class="piece">
+            <span class="num">04</span>
+            <div>
+                <h2>UX Research: Immersive Learning</h2>
+                <p class="meta">2025 · NYU IDM, Ideation &amp; Prototyping · Instructor: Camila A. Morales</p>
+                <p class="role"><b>My role:</b> Team lead (3-person team) — research, VR prototyping, and usability testing.</p>
+                <p>Can an immersive space bring back students’ focus in passive lectures? We surveyed 24 NYU students, ran interviews and mess mapping, and prototyped a VR museum environment on Spatial.io. After usability testing showed users didn’t know where to start and some felt motion sick, we redesigned it with clearer directional cues and informative panels.</p>
+                <a class="more" href="immersive.html">Full case study →</a>
+            </div>
+            <div class="media">
+                <img src="ux_final.png" alt="Immersive Classroom VR prototype on Spatial.io" loading="lazy">
+                <p class="cap">Final prototype on Spatial.io.</p>
+            </div>
+        </article>
+
+        <!-- 05 Nanofab -->
+        <article class="piece">
+            <span class="num">05</span>
+            <div>
+                <h2>Nanofab VR Training Modules</h2>
+                <p class="meta">2026 · NYU Tandon Digital Learning</p>
+                <p class="role"><b>My role:</b> Graduate Production Assistant — designed and built the modules.</p>
+                <p>360° VR training modules for NYU Tandon’s Nanofab initiative, built in Uptale. I designed the scenes, hotspots, overlays, and navigation flows, took part in the 360° filming, and QA-tested each module across Meta Quest 3 and web.</p>
+                <a class="more" href="nanofab-details.html">Full case study →</a>
+            </div>
+            <div class="media">
+                <img src="nanofab_scene_fumehood.png" alt="Nanofab VR module: 360-degree cleanroom scene with a drag-to-fume-hood interaction" loading="lazy">
+                <p class="cap">Cleanroom scene with an interactive task.</p>
+            </div>
+        </article>
+
+        <!-- 06 Hand Heart -->
+        <article class="piece">
+            <span class="num">06</span>
+            <div>
+                <h2>Interactive Hand Heart Game</h2>
+                <p class="meta">2025 · NYU IDM, Creative Coding · Instructor: Craig Fahner</p>
+                <p class="role"><b>My role:</b> Solo project — concept, code, and visuals.</p>
+                <p>A two-player game: ml5.js Handpose tracks both players’ hands, and when their fingers form a heart together, the canvas bursts into a generative p5.js celebration.</p>
+                <a class="more" href="handcoding.html">Full case study →</a>
+            </div>
+            <div class="media">
+                <div class="video-embed"><iframe src="https://www.youtube.com/embed/lDH4DXnp0fk" title="Hand Heart Game demo" allowfullscreen></iframe></div>
+                <p class="cap">Demo.</p>
+            </div>
+        </article>
+    </div>
+
+    <footer class="site-foot"><div class="wrap"><div class="foot-in">
+        <a href="mailto:yh2426@nyu.edu" class="back">yh2426@nyu.edu</a>
+        <a href="index.html" class="next"><span>See everything</span><span class="t">Full portfolio</span></a>
+    </div></div></footer>
+</body>
+</html>
