@@ -1,11 +1,11 @@
 /* Shared style for inner pages — matches the homepage (editorial direction) */
 :root {
-    --bg: #F4F3F0;
+    --bg: #FBFAF7;
     --ink: #161616;
-    --sub: #5f5f5f;
-    --line: #CFCCC5;
-    --thumb: #E3E0DA;
-    --panel: #ECEAE5;
+    --sub: #6b6b6b;
+    --line: #E2DFD8;
+    --thumb: #EFEDE8;
+    --panel: #F3F1EC;
     --serif: 'Newsreader', Georgia, serif;
     --sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
     --ease: cubic-bezier(.2, .7, .1, 1);
@@ -142,7 +142,7 @@ li { margin-bottom: 8px; }
 /* ---------- About ---------- */
 .about-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); gap: 80px; align-items: start; }
 .image-side { position: sticky; top: 32px; }
-.profile-img { display: block; width: 100%; border: 0; border-radius: 0; margin-bottom: 32px; filter: grayscale(.2); }
+.profile-img { display: block; width: 100%; border: 0; border-radius: 0; margin-bottom: 32px; }
 .contact-box { border-top: 1px solid var(--ink); padding: 20px 0 0; border-left: 0; }
 .contact-label { font-size: 12px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase; color: var(--sub); margin-bottom: 12px; }
 .contact-link { display: block; text-decoration: none; font-size: 16px; color: var(--ink); margin-bottom: 8px; }
